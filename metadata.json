@@ -1,0 +1,6 @@
+{
+  "name": "دوره کامل استقرار BANNER ARA TRADING با گوشی اندروید",
+  "description": "آموزش تصویری، سناریوی ویدئویی، شبیه‌ساز Termux و راهنمای قدم‌به‌قدم راه‌اندازی وب‌سایت React، Vite، Node.js و PostgreSQL روی سرور ایرانی فقط با گوشی اندروید.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
